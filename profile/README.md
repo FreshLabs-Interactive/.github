@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./assets/FL_Int.png" width="380" alt="FreshLabs Interactive" />
+<img src="./profile/assets/FL_Int.png" width="380" alt="FreshLabs Interactive" />
 
 # BUILDING BEYOND THE ORDINARY.
 
