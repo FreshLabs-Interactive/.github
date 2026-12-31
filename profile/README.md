@@ -1,13 +1,14 @@
  <div align="center">
 
-<img src="./profile/assets/FL_Int.png" width="360" alt="FreshLabs Interactive Logo" />
+<img src="./assets/FL_Int.png" width="380" alt="FreshLabs Interactive" />
 
 # BUILDING BEYOND THE ORDINARY.
 
 **INDEPENDENT DEVELOPMENT • SOFTWARE ENGINEERING • HARDWARE INNOVATION**
 
-[![GitHub](https://img.shields.io/badge/GitHub-FreshLabs--Interactive-111111?style=for-the-badge&logo=github&logoColor=FF0000)](https://github.com/FreshLabs-Interactive)
-[![Repositories](https://img.shields.io/badge/Explore-Projects-111111?style=for-the-badge&logo=github&logoColor=FF0000)](https://github.com/FreshLabs-Interactive?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GITHUB-FRESHLABS--INTERACTIVE-FF0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive)
+[![Repositories](https://img.shields.io/badge/EXPLORE-OUR%20PROJECTS-181818?style=for-the-badge&logo=github&logoColor=FF0000)](https://github.com/FreshLabs-Interactive?tab=repositories)
+[![Website](https://img.shields.io/badge/WEBSITE-FRESHLABS-181818?style=for-the-badge&logo=googlechrome&logoColor=FF0000)](https://freshlabs-interactive.github.io/)
 
 </div>
 
@@ -15,19 +16,19 @@
 
 <div align="center">
 
-### ` WHO WE ARE `
+## ` WHO WE ARE `
 
-**WE CREATE. WE ENGINEER. WE INNOVATE.**
+### WE CREATE. WE ENGINEER. WE INNOVATE.
 
 </div>
 
-FreshLabs Interactive is an independent development studio dedicated to building custom software, interactive experiences, hardware solutions, and experimental technology.
+FreshLabs Interactive is an independent development studio focused on custom software, game development, embedded electronics, hardware engineering, and experimental technology.
 
-Our work spans multiple areas of development, combining software engineering, game development, electronics, embedded systems, 3D modeling, and hardware modification.
+Our projects span multiple disciplines, from developing custom Xbox 360 applications and hardware interfaces to building Unity development tools, desktop software, wireless electronics, and custom utilities.
 
-From custom Unity development tools and desktop applications to ESP32-powered devices and Xbox 360 engineering, every project represents an opportunity to explore new ideas and build something useful.
+We believe technology should be understood, explored, modified, and improved.
 
-We believe in understanding how technology works, pushing beyond its limitations, and creating our own solutions when existing ones aren't enough.
+**We don't wait for the tools we need. We build them.**
 
 ---
 
@@ -37,33 +38,33 @@ We believe in understanding how technology works, pushing beyond its limitations
 <tr>
 <td width="50%" valign="top">
 
-<h3>🎮 GAME DEVELOPMENT</h3>
+### 🎮 GAME & UNITY DEVELOPMENT
 
-Custom game development and tools built around Unity.
+Building interactive experiences and development tools.
 
 - Unity 6 / Unity 6.3
 - Custom Unity Editor extensions
 - C# gameplay systems
 - URP shader development
 - Character and hair systems
-- Blender development tools
-- Asset pipeline automation
-- Game development utilities
+- Blender tools and automation
+- 3D asset pipelines
+- Custom game development utilities
 
 </td>
 <td width="50%" valign="top">
 
-<h3>💻 SOFTWARE ENGINEERING</h3>
+### 💻 SOFTWARE ENGINEERING
 
-Custom applications and utilities designed to solve real problems.
+Custom applications and utilities built to solve real-world problems.
 
-- C# and .NET development
+- C# / .NET development
 - WPF desktop applications
-- .NET MAUI Android applications
+- .NET MAUI / Android
 - Windows utilities
-- File management tools
 - Developer productivity tools
-- Automation systems
+- Workflow automation
+- File and media management
 - Custom application interfaces
 
 </td>
@@ -71,34 +72,34 @@ Custom applications and utilities designed to solve real problems.
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔌 ELECTRONICS & EMBEDDED SYSTEMS</h3>
+### 🔌 ELECTRONICS & EMBEDDED SYSTEMS
 
-Hardware projects combining electronics, firmware, and custom interfaces.
+Hardware engineering combining firmware, electronics, and custom interfaces.
 
-- ESP32 / ESP32-C3 / ESP32-S3
+- ESP32 / ESP8266
 - Arduino / ATmega32U4
 - Custom macropads and controllers
-- OLED and TFT displays
+- OLED / TFT displays
 - ESP-NOW wireless communication
-- Bluetooth HID devices
-- Sensor integration
+- Bluetooth HID development
+- UART communication
 - Custom firmware and electronics
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🛠️ CONSOLE MODDING & ENGINEERING</h3>
+### 🛠️ CONSOLE MODDING & ENGINEERING
 
-Hardware and software development for console customization and modification.
+Custom applications, hardware modifications, and software for Xbox 360.
 
-- Xbox 360 RGH / RGH3
-- Custom diagnostic systems
-- Sentry monitoring systems
-- LED control systems
-- Console utilities
-- Hardware modifications
-- Custom display interfaces
-- Console automation and tools
+- Xbox 360 RGH / JTAG
+- DashLaunch plugins
+- Custom console applications
+- System monitoring and diagnostics
+- Ring of Light customization
+- LED controllers
+- Console audio and media systems
+- Hardware/software integration
 
 </td>
 </tr>
@@ -108,46 +109,139 @@ Hardware and software development for console customization and modification.
 
 ## `02` — FEATURED PROJECTS
 
-A selection of projects from the FreshLabs Interactive development ecosystem.
+<div align="center">
+
+### BUILT BY FRESHLABS INTERACTIVE
+
+Custom applications and engineering projects developed for real hardware and software environments.
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🔔 XNotify Tweaks</h3>
+### 🎵 Xtune360
 
-Custom Xbox 360 notification functionality and console customization.
+**Background Music Player for Xbox 360**
 
-[VIEW PROJECT →](https://github.com/FreshLabs-Interactive/XNotify-Tweaks)
+A background music player for RGH/JTAG consoles, featuring a floating Now Playing dock and a full-screen controller application.
+
+- Background music playback
+- In-game floating music dock
+- Full-screen music library
+- Album artwork and metadata
+- Audio visualization
+- DashLaunch integration
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/Xtune360)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>💡 Lightshow v3</h3>
+### 📦 Se7enZip
 
-An Xbox 360 Ring of Light and power LED customization system featuring programmable lighting sequences and an onboard Studio.
+**Advanced Archive Extraction for Xbox 360**
 
-[VIEW PROJECT →](https://github.com/FreshLabs-Interactive/Lightshow-v3)
+A modern archive extraction application for RGH/JTAG consoles, supporting a wide range of archive formats.
+
+- ZIP and ZIP64
+- 7z archives
+- RAR 1.5–5.0
+- TAR / TAR.GZ / TGZ
+- Password-protected ZIP and RAR
+- Extraction progress and cancellation
+- FATX filename handling
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/Se7enZip)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🖥️ xLume360 + Sentry Sync</h3>
+### 💡 Lightshow V3
 
-An integration of xLume and Sentry Sync, bringing together custom console lighting and system monitoring.
+**Xbox 360 LED Customization Studio**
 
-[VIEW PROJECT →](https://github.com/FreshLabs-Interactive/xLume360-with-Sentry-Sync)
+A custom Xbox 360 Ring of Light and center power LED application with a built-in animation editor.
+
+- Individual LED testing
+- Custom lighting sequences
+- Frame-by-frame Studio
+- 15 effect generators
+- Timeline editing
+- Undo / redo
+- DashLaunch boot integration
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/Lightshow-v3)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎞️ Xbox 360 WMV9 Creator</h3>
+### 🔴 xLume360 V3
 
-A custom video conversion utility for creating Xbox 360-compatible WMV9 files for fakeanim.xex.
+**Advanced Xbox 360 LED Controller**
 
-[VIEW PROJECT →](https://github.com/FreshLabs-Interactive/Xbox-360-WMV9-Creator)
+A redesigned application and DashLaunch plugin for the xLume ESP8266 LED controller.
+
+- RGB and HSV controls
+- 23 lighting effects
+- Animated LED preview
+- Temperature-based lighting
+- Per-game lighting profiles
+- Event-triggered effects
+- Custom 3D-printable enclosure
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/xLume360-v3)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ xLume360 + Sentry Sync
+
+**Wireless Console Monitoring & Lighting**
+
+A combination of xLume and Sentry Sync, integrating custom Xbox 360 lighting and system monitoring.
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/xLume360-with-Sentry-Sync)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔔 XNotify Tweaks
+
+**Custom Xbox 360 Notifications**
+
+A custom Xbox 360 notification application for creating and managing console notifications, with an included DashLaunch plugin.
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/XNotify-Tweaks)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎞️ Xbox 360 WMV9 Creator
+
+**Xbox 360 Media Conversion Utility**
+
+A custom utility for generating Xbox 360-compatible WMV9 video files for fakeanim.xex.
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/Xbox-360-WMV9-Creator)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔧 xLume360 V3 Hardware
+
+**Custom Electronics & Hardware**
+
+The xLume hardware ecosystem includes firmware, PCB manufacturing files, 3D-printable components, and the electronics supporting the Xbox 360 lighting controller.
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-FF0000?style=flat-square&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive/xLume360-v3)
 
 </td>
 </tr>
@@ -155,25 +249,26 @@ A custom video conversion utility for creating Xbox 360-compatible WMV9 files fo
 
 <div align="center">
 
-[![Explore All Projects](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-FF0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive?tab=repositories)
+[![ALL PROJECTS](https://img.shields.io/badge/EXPLORE_ALL_46_REPOSITORIES-FF0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive?tab=repositories)
 
 </div>
 
 ---
 
-## `03` — SOFTWARE & DEVELOPMENT TOOLS
+## `03` — FRESHLABS PROJECT ECOSYSTEM
 
-Beyond our featured projects, FreshLabs develops a collection of tools and utilities designed to improve development workflows.
+Our development work extends beyond individual applications.
 
-| Category | Technologies and Projects |
+| Division | Focus |
 |:---|:---|
-| Unity Development | Editor extensions, shaders, localization, automation |
-| Desktop Software | WPF, .NET 8/9, C# |
+| Xbox 360 Development | Homebrew applications, DashLaunch plugins, console utilities |
+| Hardware Engineering | ESP32, ESP8266, Arduino, custom circuits |
+| Wireless Systems | Bluetooth, ESP-NOW, UART, wireless interfaces |
+| Unity Development | Editor extensions, shaders, gameplay systems |
+| Desktop Software | WPF, .NET, Windows applications |
 | Mobile Development | .NET MAUI, Android |
-| 3D Development | Blender, DAZ Studio, asset pipelines |
-| Developer Tools | Git integration, file utilities, automation |
-| Video & Media | Video conversion, hardware encoding, media utilities |
-| Embedded Software | ESP32 firmware, Arduino, Bluetooth |
+| 3D Development | Blender, DAZ Studio, custom asset tools |
+| Media Engineering | Video conversion, encoding, media utilities |
 
 ---
 
@@ -185,11 +280,11 @@ Beyond our featured projects, FreshLabs develops a collection of tools and utili
 
 <img src="https://skillicons.dev/icons?i=cs,cpp,python,js,html,css" />
 
-### FRAMEWORKS & GAME DEVELOPMENT
+### FRAMEWORKS & DEVELOPMENT
 
 <img src="https://skillicons.dev/icons?i=dotnet,unity,blender" />
 
-### HARDWARE & EMBEDDED DEVELOPMENT
+### HARDWARE & EMBEDDED SYSTEMS
 
 <img src="https://skillicons.dev/icons?i=arduino,raspberrypi" />
 
@@ -201,23 +296,22 @@ Beyond our featured projects, FreshLabs develops a collection of tools and utili
 
 ---
 
-## `05` — ENGINEERING & EXPERIMENTATION
+## `05` — HARDWARE & ENGINEERING
 
-Not every project starts with an existing solution.
+We develop and experiment with hardware that bridges the gap between software and physical systems.
 
-Some of our work involves exploring hardware limitations, reverse-engineering workflows, developing custom communication protocols, and building tools to bridge technologies that weren't originally designed to work together.
+Our engineering interests include:
 
-Areas of ongoing experimentation include:
+- Embedded microcontrollers and custom firmware
+- Wireless device communication
+- Custom OLED and TFT display interfaces
+- Console diagnostic and monitoring systems
+- Custom PCB layouts and electronics
+- Bluetooth and USB peripherals
+- 3D-printed hardware enclosures
+- Hardware/software interoperability
 
-- Embedded wireless communication
-- Custom hardware interfaces
-- Bluetooth and USB device development
-- Console diagnostics and monitoring
-- 3D asset processing and automation
-- Custom software integrations
-- Hardware and software interoperability
-
-**The goal is simple: understand the technology, find the possibilities, and build the solution.**
+**From circuit design to finished applications, we work across the entire development process.**
 
 ---
 
@@ -229,13 +323,14 @@ Areas of ongoing experimentation include:
 
 </div>
 
-| Principle | Description |
+| PRINCIPLE | OUR APPROACH |
 |:---|:---|
-| INNOVATION | Explore ideas beyond conventional solutions. |
+| INNOVATION | Explore possibilities beyond conventional solutions. |
 | ENGINEERING | Understand the systems behind the technology. |
-| DEVELOPMENT | Turn concepts into functional projects. |
-| EXPERIMENTATION | Test, modify, improve, and push boundaries. |
-| OPEN DEVELOPMENT | Share projects, tools, and knowledge with the community. |
+| DEVELOPMENT | Turn ideas into functional software and hardware. |
+| EXPERIMENTATION | Test, modify, refine, and improve. |
+| INDEPENDENCE | Build custom tools and solutions instead of accepting limitations. |
+| OPEN DEVELOPMENT | Share useful projects and knowledge with the community. |
 
 ---
 
@@ -243,21 +338,25 @@ Areas of ongoing experimentation include:
 
 <div align="center">
 
-<h3>HAVE A LOOK AROUND.</h3>
+### DISCOVER WHAT WE'RE BUILDING.
 
-Discover our projects, explore our source code, and follow development.
-
-[![Repositories](https://img.shields.io/badge/ALL_REPOSITORIES-FF0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive?tab=repositories)
-
-[![Organization](https://img.shields.io/badge/FRESHLABS_INTERACTIVE-181818?style=for-the-badge&logo=github&logoColor=FF0000)](https://github.com/FreshLabs-Interactive)
+Explore our repositories, applications, hardware projects, and development tools.
 
 <br/>
 
-<img src="./assets/FL_Int.png" width="190" alt="FreshLabs Interactive" />
+[![GitHub Organization](https://img.shields.io/badge/FRESHLABS_INTERACTIVE-FF0000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FreshLabs-Interactive)
+
+[![Repositories](https://img.shields.io/badge/BROWSE_REPOSITORIES-181818?style=for-the-badge&logo=github&logoColor=FF0000)](https://github.com/FreshLabs-Interactive?tab=repositories)
+
+[![Website](https://img.shields.io/badge/VISIT_FRESHLABS_WEBSITE-181818?style=for-the-badge&logo=googlechrome&logoColor=FF0000)](https://freshlabs-interactive.github.io/)
+
+<br/>
+
+<img src="./assets/FL_Int.png" width="220" alt="FreshLabs Interactive" />
 
 # FRESHLABS INTERACTIVE
 
-**BUILDING BEYOND THE ORDINARY.**
+### BUILDING BEYOND THE ORDINARY.
 
 <sub>INDEPENDENT DEVELOPMENT • CREATIVE ENGINEERING • CONTINUOUS INNOVATION</sub>
 
